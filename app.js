@@ -62,6 +62,17 @@
       } else {
         sekcjaLit.style.display = "none";
       }
+	  
+	  trybRekonstrukcji = false;
+	  zachowanaKamera = null; // Nowy zabytek ma się wycentrować od zera
+	  toggleReconBtn.classList.remove('active');
+	  toggleReconBtn.textContent = "Rekonstrukcja";
+
+	  if (zabytek.rekonstrukcja && zabytek.rekonstrukcja.trim() !== "") {
+		toggleReconBtn.style.display = "inline-block";
+	  } else {
+		toggleReconBtn.style.display = "none";
+	  }
 
       const docelowyUrl = `${BAZA_URL}/Modele/${zabytek.plik}`;
       
@@ -195,6 +206,23 @@
       }
     });
     viewer.addEventListener('load', () => { usunZnaczniki(); if (trybMiarki) measureOutput.textContent = "Kliknij 1. punkt na modelu..."; });
+	
+	viewer.addEventListener('load', () => {
+  statusBox.style.display = "none";
+
+  // Jeśli to była podmiana oryginał <-> rekonstrukcja, przywracamy dokładnie ten sam kąt kamery
+  if (zachowanaKamera) {
+    viewer.cameraOrbit = zachowanaKamera.orbit;
+    viewer.cameraTarget = zachowanaKamera.target;
+    viewer.jumpCameraToGoal();
+    domyslnyTarget = zachowanaKamera.target;
+    zachowanaKamera = null;
+  } else {
+    domyslnyTarget = viewer.getCameraTarget().toString();
+  }
+
+  // ... reszta dotychczasowego kodu (reset miarki i odczyt materiałów) bez zmian ...
+});
 
     // --- FULLSCREEN ---
     const viewerSection = document.querySelector('.viewer-section');
@@ -231,6 +259,34 @@
 	let zapisaneMaterialy = [];
 	let trybSurowy = false;
 	let modelMaWarianty = false;
+	
+	
+// --- Rekonstrukcja - Ten sam kąt widzenia --- //
+const toggleReconBtn = document.getElementById('toggle-recon-btn');
+let trybRekonstrukcji = false;
+let zachowanaKamera = null; // Zapamiętuje kąt widzenia podczas podmiany pliku
+
+toggleReconBtn.addEventListener('click', () => {
+  if (!aktualnyZabytek || !aktualnyZabytek.rekonstrukcja) return;
+
+  trybRekonstrukcji = !trybRekonstrukcji;
+  toggleReconBtn.classList.toggle('active', trybRekonstrukcji);
+  toggleReconBtn.textContent = trybRekonstrukcji ? "Oryginał" : "Rekonstrukcja";
+
+  // 1. Zapamiętujemy obecne ustawienie kamery, żeby widok nie przeskoczył
+  zachowanaKamera = {
+    orbit: viewer.getCameraOrbit().toString(),
+    target: viewer.getCameraTarget().toString()
+  };
+
+  // 2. Podmieniamy plik .glb
+  const plikDocelowy = trybRekonstrukcji ? aktualnyZabytek.rekonstrukcja : aktualnyZabytek.plik;
+  const nazwaStanu = trybRekonstrukcji ? "rekonstrukcji" : "oryginału";
+
+  statusBox.style.display = "block";
+  statusBox.textContent = `Ładowanie ${nazwaStanu}: ${aktualnyZabytek.tytul}...`;
+  viewer.src = `${BAZA_URL}/Modele/${plikDocelowy}`;
+});
 
 viewer.addEventListener('load', () => {
   trybSurowy = false;
