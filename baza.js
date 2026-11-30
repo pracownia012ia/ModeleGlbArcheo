@@ -408,6 +408,16 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           opis: "Srebrna fibula typu A.167 z okresu rzymskiego (2 poł. III – pocz. IV w. po Chr., kultura ……)",
           badania: "Badania wykopaliskowe w 2016 r. (P. Łuczkiewicz, J. Kleemann)",
           miejsce: "Zbiory Muzeum Zamkowego w Malborku",
+          literatura: "Łuczkiewicz et al. 2020"
+        },
+		{
+		  tytul: "Zawieszka Gruszkowata",
+          plik: "PLZawieszkaGruszAuGlbAO.glb",
+          poster: "54. 2014-35-ZawGruszkowataPrev.png",
+          stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
+          opis: "Złota zawieszka gruszkowata z okresu rzymskiego (koniec II – pocz. III w. po Chr., kultura …wielbarska…)",
+          badania: "Badania wykopaliskowe w 2014 r. (P. Łuczkiewicz, J. Kleemann)",
+          miejsce: "Zbiory Muzeum Zamkowego w Malborku",
           literatura: "Niepublikowana"
         },
         {
