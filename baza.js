@@ -400,6 +400,16 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory Muzeum Zamkowego w Malborku",
           literatura: "Niepublikowana"
         },
+		{
+		  tytul: "Fibula Srebrna A.167",
+          plik: "PLFibulaAg2016-16GlbAO.glb",
+          poster: "53. 2016-16-FibulaCL19948Prev.png",
+          stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
+          opis: "Srebrna fibula typu A.167 z okresu rzymskiego (2 poł. III – pocz. IV w. po Chr., kultura ……)",
+          badania: "Badania wykopaliskowe w 2016 r. (P. Łuczkiewicz, J. Kleemann)",
+          miejsce: "Zbiory Muzeum Zamkowego w Malborku",
+          literatura: "Niepublikowana"
+        },
         {
           tytul: "Zapinka Kaczkowata",
           plik: "MZFibulaKaczkAO.glb",
