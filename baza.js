@@ -370,6 +370,16 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
 		
       ],
       "rzym": [
+		{
+          tytul: "Miecz",
+          plik: "PLMiecz1201956GlbAO.glb",
+          poster: "50_zdjecie_Miecz1",
+          stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
+          opis: "Miecz jednosieczny z młodszego okresu przedrzymskiego (koniec I w. przed Chr., kultura ……)",
+          badania: "Badania wykopaliskowe w 2019 r. (P. Łuczkiewicz, J. Kleemann)",
+          miejsce: "Zbiory Muzeum Zamkowego w Malborku",
+          literatura: "Łuczkiewicz 2021"
+        },
         {
           tytul: "Zapinka Kaczkowata",
           plik: "MZFibulaKaczkAO.glb",
@@ -394,7 +404,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
 		  tytul: "Fibula Feugere 11",
           plik: "PLFibula201942Cz1GlbAO.glb",
           poster: "51. Fibula Feugere 11.png",
-          stanowisko: "Malbork-Wielbark, woj. pomorskie",
+          stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
           opis: "Brązowa fibula typu Feugère 11 z młodszego okresu przedrzymskiego (koniec I w. przed Chr., kultura ……)",
           badania: "Badania wykopaliskowe w 2019 r. (P. Łuczkiewicz, J. Kleemann)",
           miejsce: "Zbiory Muzeum Zamkowego w Malborku",
