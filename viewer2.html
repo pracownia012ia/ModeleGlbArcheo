@@ -7,243 +7,232 @@
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
   <style>
     /* ZMIENNE KOLORYSTYCZNE - Domyślnie Jasny Motyw */
-    :root {
-      --bg-main: #ffffff;
-      --bg-sidebar: #f8f9fa;
-      --bg-panel: #ffffff;
-      --bg-viewer-grad: radial-gradient(circle, #e5e7eb 0%, #d1d5db 100%);
-      --text-main: #1f2937;
-      --text-muted: #6b7280;
-      --accent: #00457d; /* Granat UMCS */
-      --accent-hover: #00335c;
-      --accent-glow: rgba(0, 69, 125, 0.4);
-      --border: #d1d5db;
-      --btn-bg: #ffffff;
-      --btn-bg-hover: #f3f4f6;
-      --btn-text: #1f2937;
-      --overlay-bg: rgba(255, 255, 255, 0.95);
-      --measure-pt: #00457d;
-      --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
+:root {
+  --bg-main: #ffffff;
+  --bg-sidebar: #f8f9fa;
+  --bg-panel: #ffffff;
+  --bg-viewer-grad: radial-gradient(circle, #e5e7eb 0%, #d1d5db 100%);
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --accent: #00457d; /* Granat UMCS */
+  --accent-hover: #00335c;
+  --accent-glow: rgba(0, 69, 125, 0.4);
+  --border: #d1d5db;
+  --btn-bg: #ffffff;
+  --btn-bg-hover: #f3f4f6;
+  --btn-text: #1f2937;
+  --overlay-bg: rgba(255, 255, 255, 0.95);
+  --measure-pt: #00457d;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
 
-    /* Klasa dla Ciemnego Motywu (przełączana przyciskiem) */
-    body.dark-theme {
-      --bg-main: #18181b;
-      --bg-sidebar: #202024;
-      --bg-panel: #1c1c1f;
-      --bg-viewer-grad: radial-gradient(circle, #27272a 0%, #18181b 100%);
-      --text-main: #f4f4f5;
-      --text-muted: #a1a1aa;
-      --accent: #fbbf24; /* Złoty / Bursztynowy */
-      --accent-hover: #d97706;
-      --accent-glow: rgba(251, 191, 36, 0.5);
-      --border: #3f3f46;
-      --btn-bg: #27272a;
-      --btn-bg-hover: #3f3f46;
-      --btn-text: #ffffff;
-      --overlay-bg: rgba(24, 24, 27, 0.85);
-      --measure-pt: #ef4444;
-      --shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
-    }
+/* Klasa dla Ciemnego Motywu (przełączana przyciskiem) */
+body.dark-theme {
+  --bg-main: #18181b;
+  --bg-sidebar: #202024;
+  --bg-panel: #1c1c1f;
+  --bg-viewer-grad: radial-gradient(circle, #27272a 0%, #18181b 100%);
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #fbbf24; /* Złoty / Bursztynowy */
+  --accent-hover: #d97706;
+  --accent-glow: rgba(251, 191, 36, 0.5);
+  --border: #3f3f46;
+  --btn-bg: #27272a;
+  --btn-bg-hover: #3f3f46;
+  --btn-text: #ffffff;
+  --overlay-bg: rgba(24, 24, 27, 0.85);
+  --measure-pt: #ef4444;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
 
-    * { box-sizing: border-box; }
-    body, html {
-      margin: 0; padding: 0; width: 100%; height: 100%;
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-main); color: var(--text-main); overflow: hidden;
-      transition: background-color 0.3s, color 0.3s;
-    }
+/* POPRAWIONA GWIAZDKA (*) ZAMIAST MYŚLNIKA (-) */
+* { box-sizing: border-box; }
 
-    .layout { display: flex; width: 100%; height: 100%; transition: margin-right 0.3s ease; }
+body, html {
+  margin: 0; padding: 0; width: 100%; height: 100%;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-main); color: var(--text-main); overflow: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
 
-    /* Ukrywanie panelu bocznego */
-    .layout.sidebar-collapsed .sidebar { margin-right: -380px; }
+.layout { display: flex; width: 100%; height: 100%; transition: margin-right 0.3s ease; }
 
-    .viewer-section {
-      flex: 1; position: relative; height: 100%;
-      background: var(--bg-viewer-grad);
-      transition: background 0.3s;
-    }
+/* Ukrywanie panelu bocznego */
+.layout.sidebar-collapsed .sidebar { margin-right: -380px; }
 
-    model-viewer { width: 100%; height: 100%; --poster-color: transparent; }
+.viewer-section {
+  flex: 1; position: relative; height: 100%;
+  background: var(--bg-viewer-grad);
+  transition: background 0.3s;
+}
 
-    /* Pływające przyciski górne (Motyw i Zwijanie) */
-    .ui-btn {
-      position: absolute; z-index: 10;
-      background-color: var(--overlay-bg); color: var(--text-main);
-      border: 1px solid var(--border); border-radius: 6px;
-      padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
-      box-shadow: var(--shadow); transition: all 0.2s;
-      display: flex; align-items: center; gap: 6px;
-    }
-    .ui-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--accent); }
-    
-    #theme-toggle-btn { top: 16px; left: 16px; }
-    #toggle-sidebar-btn { top: 16px; right: 16px; }
+model-viewer { width: 100%; height: 100%; --poster-color: transparent; }
 
-    /* Komunikat ładowania na środku */
-    #status-box {
-      background-color: var(--overlay-bg); color: var(--text-main);
-      border-radius: 8px; border: 1px solid var(--border);
-      padding: 12px 22px; font-weight: 600; font-size: 14px;
-      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-      z-index: 20; box-shadow: var(--shadow); text-align: center; pointer-events: none;
-    }
+/* Pływające przyciski górne (Motyw i Zwijanie) */
+.ui-btn {
+  position: absolute; z-index: 10;
+  background-color: var(--overlay-bg); color: var(--text-main);
+  border: 1px solid var(--border); border-radius: 6px;
+  padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
+  box-shadow: var(--shadow); transition: all 0.2s;
+  display: flex; align-items: center; gap: 6px;
+}
+.ui-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--accent); }
 
-    /* Prawy panel boczny */
-    .sidebar {
-      width: 380px; height: 100%; background-color: var(--bg-sidebar);
-      border-left: 1px solid var(--border); display: flex; flex-direction: column;
-      transition: margin-right 0.3s ease, margin-bottom 0.3s ease, background-color 0.3s;
-    }
-    .selector-header {
-      padding: 14px 16px; border-bottom: 1px solid var(--border); background-color: var(--bg-panel);
-    }
-    .selector-title {
-      font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px;
-      color: var(--text-muted); margin-bottom: 8px; font-weight: 700;
-    }
+#theme-toggle-btn { top: 16px; left: 16px; }
+#toggle-sidebar-btn { top: 16px; right: 16px; }
 
-    /* Siatka Kafelków (Tekst na górze, obrazek na dole) */
-    .artifact-list {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
-      gap: 8px; max-height: 250px; overflow-y: auto;
-    }
-    .artifact-btn {
-      background-color: var(--btn-bg); border: 1px solid var(--border);
-      border-radius: 6px; padding: 6px; cursor: pointer;
-      display: flex; flex-direction: column; align-items: center; gap: 6px;
-      transition: all 0.2s ease;
-    }
-    .artifact-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--text-muted); }
-    .artifact-btn.active {
-      border-color: var(--accent); background-color: var(--btn-bg);
-      box-shadow: 0 0 8px var(--accent-glow);
-    }
-    .artifact-btn-title {
-      color: var(--text-main); font-size: 11px; font-weight: 700;
-      text-align: center; line-height: 1.25; width: 100%; word-break: break-word;
-    }
-    .artifact-btn-img {
-      width: 100%; height: 65px; object-fit: cover; border-radius: 4px;
-      background-color: var(--bg-main); border: 1px solid var(--border);
-    }
+/* Komunikat ładowania na środku */
+#status-box {
+  background-color: var(--overlay-bg); color: var(--text-main);
+  border-radius: 8px; border: 1px solid var(--border);
+  padding: 12px 22px; font-weight: 600; font-size: 14px;
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  z-index: 20; box-shadow: var(--shadow); text-align: center; pointer-events: none;
+}
 
-    /* Karta informacyjna */
-    .info-panel { padding: 18px 16px; overflow-y: auto; flex: 1; }
-    .artifact-main-title {
-      margin: 0 0 16px 0; font-size: 18px; color: var(--text-main);
-      border-bottom: 1px solid var(--border); padding-bottom: 10px;
-    }
-    .meta-item { margin-bottom: 14px; }
-    .meta-label {
-      font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;
-      color: var(--accent); font-weight: 700; margin-bottom: 3px;
-    }
-    .meta-value { font-size: 13.5px; line-height: 1.45; color: var(--text-main); margin: 0; }
+/* Prawy panel boczny */
+.sidebar {
+  width: 380px; height: 100%; background-color: var(--bg-sidebar);
+  border-left: 1px solid var(--border); display: flex; flex-direction: column;
+  transition: margin-right 0.3s ease, margin-bottom 0.3s ease, background-color 0.3s;
+}
 
-    /* Pasek narzędzi pomiarowych i fullscreen */
-    .measure-toolbar {
-      position: absolute; bottom: 16px; left: 16px; z-index: 10;
-      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-      background-color: var(--overlay-bg); padding: 8px 12px;
-      border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow);
-    }
-    .measure-btn {
-      background-color: var(--btn-bg); color: var(--btn-text);
-      border: 1px solid var(--border); padding: 6px 12px; border-radius: 6px;
-      font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s;
-    }
-    .measure-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--accent); }
-    .measure-btn.active { background-color: var(--accent); border-color: var(--accent-hover); color: #fff; }
-    .measure-result { font-size: 13px; font-weight: 700; color: var(--accent); }
+/* SEKCJA 1: Wybór zabytku */
+.selector-header {
+  padding: 14px 16px; border-bottom: 1px solid var(--border);
+  background-color: var(--bg-panel); flex-shrink: 0;
+}
+.selector-title {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px;
+  color: var(--text-muted); margin-bottom: 8px; font-weight: 700;
+}
 
-    /* Hotspoty (kropki pomiarowe) */
-    .measure-point {
-      width: 12px; height: 12px; border-radius: 50%;
-      border: 2px solid #ffffff; background-color: var(--measure-pt);
-      box-shadow: 0 0 8px var(--accent-glow); pointer-events: none;
-    }
+/* Siatka Kafelków (Tekst na górze, obrazek na dole) */
+.artifact-list {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+  gap: 8px; max-height: 250px; overflow-y: auto;
+}
+.artifact-btn {
+  background-color: var(--btn-bg); border: 1px solid var(--border);
+  border-radius: 6px; padding: 6px; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  transition: all 0.2s ease;
+}
+.artifact-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--text-muted); }
+.artifact-btn.active {
+  border-color: var(--accent); background-color: var(--btn-bg);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+.artifact-btn-title {
+  color: var(--text-main); font-size: 11px; font-weight: 700;
+  text-align: center; line-height: 1.25; width: 100%; word-break: break-word;
+}
+.artifact-btn-img {
+  width: 100%; height: 65px; object-fit: cover; border-radius: 4px;
+  background-color: var(--bg-main); border: 1px solid var(--border);
+}
 
-    /* Pełny ekran */
-    .viewer-section:fullscreen { width: 100vw; height: 100vh; position: relative; }
-    .viewer-section:-webkit-full-screen { width: 100vw; height: 100vh; position: relative; }
+/* SEKCJA 2: Pasek funkcji zabytku */
+.functions-section {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg-panel);
+  flex-shrink: 0;
+}
+.artifact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 
-    @media (max-width: 768px) {
-      .layout { flex-direction: column; }
-      .layout.sidebar-collapsed .sidebar { margin-right: 0; margin-bottom: -50%; }
-      .viewer-section { height: 52%; }
-      .sidebar { width: 100%; height: 48%; border-left: none; border-top: 1px solid var(--border); }
-    }
-	
-		/* SEKCJA 2: Pasek funkcji zabytku */
-	.functions-section {
-	  padding: 12px 16px;
-	  border-bottom: 1px solid var(--border);
-	  background-color: var(--bg-panel);
-	  flex-shrink: 0;
-	}
-	.artifact-actions {
-	  display: flex;
-	  flex-wrap: wrap;
-	  gap: 8px;
-	}
+/* SEKCJA 3: Karta informacyjna */
+.info-panel {
+  padding: 18px 16px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+.artifact-main-title {
+  margin: 0 0 16px 0; font-size: 18px; color: var(--text-main);
+  border-bottom: 1px solid var(--border); padding-bottom: 10px;
+}
+.meta-item { margin-bottom: 14px; }
+.meta-label {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;
+  color: var(--accent); font-weight: 700; margin-bottom: 3px;
+}
+.meta-value { font-size: 13.5px; line-height: 1.45; color: var(--text-main); margin: 0; }
 
-	/* Zabezpieczenie proporcji w panelu bocznym */
-	.selector-header {
-	  flex-shrink: 0;
-	}
-	.info-panel {
-	  padding: 18px 16px;
-	  overflow-y: auto;
-	  flex: 1;
-	  min-height: 0; /* Zapobiega wypychaniu poza ekran w układzie flex */
-	}
+/* Pasek narzędzi pomiarowych i fullscreen */
+.measure-toolbar {
+  position: absolute; bottom: 16px; left: 16px; z-index: 10;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  background-color: var(--overlay-bg); padding: 8px 12px;
+  border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+.measure-btn {
+  background-color: var(--btn-bg); color: var(--btn-text);
+  border: 1px solid var(--border); padding: 6px 12px; border-radius: 6px;
+  font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s;
+}
+.measure-btn:hover { background-color: var(--btn-bg-hover); border-color: var(--accent); }
+.measure-btn.active { background-color: var(--accent); border-color: var(--accent-hover); color: #fff; }
+.measure-result { font-size: 13px; font-weight: 700; color: var(--accent); }
 
-	/* NAPRAWA WIDOKU WĄSKIEGO (TELEFON / MAŁY IFRAME) */
-	@media (max-width: 768px) {
-	  .layout {
-		flex-direction: column;
-	  }
-	  .viewer-section {
-		flex: 1;
-		height: auto;
-		min-height: 45%;
-	  }
-	  .sidebar {
-		width: 100%;
-		height: 50%;
-		border-left: none;
-		border-top: 1px solid var(--border);
-		overflow-y: auto; /* Cały dolny panel można teraz płynnie przewijać! */
-		transition: height 0.3s ease, background-color 0.3s;
-	  }
-	  /* Poprawione zwijanie panelu na wąskim ekranie */
-	  .layout.sidebar-collapsed .sidebar {
-		margin-right: 0;
-		margin-bottom: 0;
-		height: 0;
-		border-top: none;
-		overflow: hidden;
-	  }
-	  /* Kafelki zabytków zamieniają się w 1 kompaktowy pasek przewijany w poziomie */
-	  .artifact-list {
-		display: flex;
-		flex-wrap: nowrap;
-		overflow-x: auto;
-		max-height: none;
-		padding-bottom: 6px;
-	  }
-	  .artifact-btn {
-		min-width: 105px;
-		flex-shrink: 0;
-	  }
-	  /* Informacje rozwijają się naturalnie wewnątrz przewijanego .sidebar */
-	  .info-panel {
-		overflow-y: visible;
-		flex: none;
-	  }
-	}
+/* Hotspoty (kropki pomiarowe) */
+.measure-point {
+  width: 12px; height: 12px; border-radius: 50%;
+  border: 2px solid #ffffff; background-color: var(--measure-pt);
+  box-shadow: 0 0 8px var(--accent-glow); pointer-events: none;
+}
+
+/* Pełny ekran */
+.viewer-section:fullscreen { width: 100vw; height: 100vh; position: relative; }
+.viewer-section:-webkit-full-screen { width: 100vw; height: 100vh; position: relative; }
+
+/* Wąski Widok (TELEFON / MAŁY IFRAME) */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+  .viewer-section {
+    flex: 1;
+    height: auto;
+    min-height: 45%;
+  }
+  .sidebar {
+    width: 100%;
+    height: 50%;
+    border-left: none;
+    border-top: 1px solid var(--border);
+    overflow-y: auto;
+    transition: height 0.3s ease, background-color 0.3s;
+  }
+  .layout.sidebar-collapsed .sidebar {
+    margin-right: 0;
+    margin-bottom: 0;
+    height: 0;
+    border-top: none;
+    overflow: hidden;
+  }
+  .artifact-list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-height: none;
+    padding-bottom: 6px;
+  }
+  .artifact-btn {
+    min-width: 105px;
+    flex-shrink: 0;
+  }
+  .info-panel {
+    overflow-y: visible;
+    flex: none;
+  }
+}
   </style>
 </head>
 <body>
