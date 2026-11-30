@@ -87,6 +87,7 @@
 	  aktualizujSekcjeFunkcji();
 	 
 	}
+	}
     
 	
 	 const functionsSection = document.getElementById('functions-section');
