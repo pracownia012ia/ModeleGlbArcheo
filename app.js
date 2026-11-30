@@ -38,6 +38,13 @@
         if (typeof viewer.updateFraming === 'function') viewer.updateFraming();
       }, 320);
     });
+	
+	const functionsSection = document.getElementById('functions-section');
+
+	function aktualizujSekcjeFunkcji() {
+	  const przyciski = document.querySelectorAll('#artifact-actions button');
+	  const maWidocznyPrzycisk = Array.from(przyciski).some(btn => btn.style.display !== 'none');
+	  functionsSection.style.display = maWidocznyPrzycisk ? 'block' : 'none';
 
     // --- ŁADOWANIE MODELI I GENEROWANIE KAFELKÓW ---
     function wybierzZabytek(index) {
@@ -90,12 +97,7 @@
 	}
     
 	
-	 const functionsSection = document.getElementById('functions-section');
-
-	function aktualizujSekcjeFunkcji() {
-	  const przyciski = document.querySelectorAll('#artifact-actions button');
-	  const maWidocznyPrzycisk = Array.from(przyciski).some(btn => btn.style.display !== 'none');
-	  functionsSection.style.display = maWidocznyPrzycisk ? 'block' : 'none';
+	 
 
     viewer.addEventListener('progress', (event) => {
       const procent = Math.round(event.detail.totalProgress * 100);
