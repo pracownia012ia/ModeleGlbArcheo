@@ -207,6 +207,16 @@
     });
     viewer.addEventListener('load', () => { usunZnaczniki(); if (trybMiarki) measureOutput.textContent = "Kliknij 1. punkt na modelu..."; });
 	
+	// Ukrywanie paska z funkcjami do różnych trybów wyświetlania jak nie ma żadnego trybu
+	const functionsSection = document.getElementById('functions-section');
+
+	function aktualizujSekcjeFunkcji() {
+	  const przyciski = document.querySelectorAll('#artifact-actions button');
+	  const maWidocznyPrzycisk = Array.from(przyciski).some(btn => btn.style.display !== 'none');
+	  functionsSection.style.display = maWidocznyPrzycisk ? 'block' : 'none';
+	}
+
+
 	viewer.addEventListener('load', () => {
   statusBox.style.display = "none";
 
