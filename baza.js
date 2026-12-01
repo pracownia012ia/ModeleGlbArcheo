@@ -484,5 +484,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
           literatura: ""
         },
+		{
+          tytul: "Przęślik z Piaskowca",
+          plik: "MZPrzeslikGlbAO.glb",
+          poster: "60. PrzeslikMakl.png",
+          stanowisko: "Gródek, stan. 1C, gm. Hrubieszów, woj. lubelskie",
+          opis: "Przęślik z piaskowca meklemburskiego z okresu rzymskiego (koniec II w. po Chr., kultura wielbarska)",
+          badania: "Badania wykopaliskowe w … r. (A. Kokowski)",
+          miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
+          literatura: ""
+        },
       ]
     };
