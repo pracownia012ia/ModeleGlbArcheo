@@ -72,7 +72,7 @@ function ustawWidokProfilu(pokaz) {
   toggleProfileBtn.classList.toggle('active', trybProfilu);
 
   if (trybProfilu && aktualnyZabytek && aktualnyZabytek.profil) {
-    profileImg.src = `${BAZA_URL}/Profile/${aktualnyZabytek.profil}`;
+    profileImg.src = `${BAZA_URL}/profile/${aktualnyZabytek.profil}`;
     profileOverlay.style.display = 'flex';
     toggleProfileBtn.textContent = "📐 Ukryj profil";
     viewer.autoRotate = false;
