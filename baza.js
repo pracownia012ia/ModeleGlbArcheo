@@ -426,6 +426,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           poster: "55. 2013-68-UrnaPrev.png",
           stanowisko: "Sobieszyn, stan. 1,gm. Ułęż, woj. lubelskie",
           opis: "Naczynie z młodszego okresu przedrzymskiego (II w. przed Chr., kultura przeworska) ",
+		  profil: "55. 2013.68NaczynieObj_profiles.png",
           badania: "Badania wykopaliskowe w 2005 r. (P. Łuczkiewicz)",
           miejsce: "Zbiory IA UMCS",
           literatura: "Łuczkiewicz 2007, 262 ryc. 1"
