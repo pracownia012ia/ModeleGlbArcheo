@@ -495,9 +495,9 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           literatura: ""
         },
 		{
-          tytul: "Przęślik z Piaskowca",
+          tytul: "Pucharek Szklany",
           plik: "MZSzklanyPuchMalyGlbAO.glb",
-          poster: "61. SzklanyPucharekMalyFinal_1.png",
+          poster: "61. SzklanyPucharekMalyFinal_1.jpg",
           stanowisko: "Masłomęcz, stan.…,gm. Hrubieszów, woj. lubelskie",
           opis: "Naśladownictwo pucharka szklanego z okresu rzymskiego (koniec III w. po Chr., kultura wielbarska)",
           badania: "Badania wykopaliskowe w … r. (A. Kokowski)",
