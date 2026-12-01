@@ -474,6 +474,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
           literatura: ""
         },
-		
+		{
+          tytul: "Srebrna klamerka esowata",
+          plik: "MZKlamEsoAgGlbAO.glb",
+          poster: "60. MZKlamEsoAgGlb2-screenshot.png",
+          stanowisko: "Masłomęcz, stan.…,gm. Hrubieszów,woj. lubelskie",
+          opis: "Srebrna klamerka esowata z okresu rzymskiego (koniec II w. po Chr., kultura wielbarska)",
+          badania: "Badania wykopaliskowe w … r. (A. Kokowski)",
+          miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
+          literatura: ""
+        },
       ]
     };
