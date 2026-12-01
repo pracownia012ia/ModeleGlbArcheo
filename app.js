@@ -19,6 +19,11 @@ const clearMeasureBtn = document.getElementById('clear-measure');
 const measureOutput = document.getElementById('measure-output');
 const viewerSection = document.querySelector('.viewer-section');
 const fullscreenBtn = document.getElementById('fullscreen-btn');
+const profileOverlay = document.getElementById('profile-overlay');
+const profileImg = document.getElementById('profile-img');
+const toggleProfileBtn = document.getElementById('toggle-profile-btn');
+
+
 
 // --- ZMIENNE STANU APLIKACJI ---
 let aktualnyZabytek = null;
@@ -32,6 +37,7 @@ let trybMiarki = false;
 let punktyPomiaru = [];
 let pozStartX = 0;
 let pozStartY = 0;
+let trybProfilu = false;
 
 // --- ZMIANA MOTYWU (Jasny / Ciemny) ---
 themeToggleBtn.addEventListener('click', () => {
@@ -60,6 +66,32 @@ function aktualizujSekcjeFunkcji() {
   const maWidocznyPrzycisk = Array.from(przyciski).some(btn => btn.style.display !== 'none');
   functionsSection.style.display = maWidocznyPrzycisk ? 'block' : 'none';
 }
+
+function ustawWidokProfilu(pokaz) {
+  trybProfilu = pokaz;
+  toggleProfileBtn.classList.toggle('active', trybProfilu);
+
+  if (trybProfilu && aktualnyZabytek && aktualnyZabytek.profil) {
+    profileImg.src = `${BAZA_URL}/Profile/${aktualnyZabytek.profil}`;
+    profileOverlay.style.display = 'flex';
+    toggleProfileBtn.textContent = "📐 Ukryj profil";
+    viewer.autoRotate = false;
+
+    // Wyłączamy aktywną miarkę 3D, aby nie wisiała nad rysunkiem 2D
+    if (trybMiarki) toggleMeasureBtn.click();
+    toggleMeasureBtn.style.display = 'none';
+  } else {
+    profileOverlay.style.display = 'none';
+    profileImg.src = "";
+    toggleProfileBtn.textContent = "📐 Profil";
+    toggleMeasureBtn.style.display = 'inline-block';
+    if (!trybMiarki) viewer.autoRotate = true;
+  }
+}
+
+toggleProfileBtn.addEventListener('click', () => {
+  ustawWidokProfilu(!trybProfilu);
+});
 
 // --- ŁADOWANIE MODELI I GENEROWANIE KAFELKÓW ---
 function wybierzZabytek(index) {
@@ -96,7 +128,12 @@ function wybierzZabytek(index) {
   } else {
     toggleReconBtn.style.display = "none";
   }
-
+	ustawWidokProfilu(false);
+  if (zabytek.profil && zabytek.profil.trim() !== "") {
+    toggleProfileBtn.style.display = "inline-block";
+  } else {
+    toggleProfileBtn.style.display = "none";
+  }
   aktualizujSekcjeFunkcji();
 
   const docelowyUrl = `${BAZA_URL}/Modele/${zabytek.plik}`;
