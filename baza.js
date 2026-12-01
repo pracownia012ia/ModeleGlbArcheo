@@ -459,6 +459,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           poster: "58. ZamoscNaczBLiskWschPrev.png",
           stanowisko: "Gródek, stan. 1C, gm. Hrubieszów, woj. lubelskie",
           opis: "Importowane naczynie z Bliskiego Wschodu z okresu rzymskiego (2. Poł. III w. po Chr., kultura wielbarska)",
+		  profil: "58. ZamoscNaczBLiskWschAgiFinal_profiles.png",
           badania: "Badania wykopaliskowe w … r. (A. Kokowski)",
           miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
           literatura: ""
