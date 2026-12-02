@@ -507,7 +507,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
           literatura: ""
         },
-		{
+		{ 
           tytul: "Pucharek Szklany",
           plik: "MZSzklanyPuchDuzyGlb2AO.glb",
           poster: "62. MZSzklanyPuchDuzyGlb2-screenshot.png",
@@ -534,6 +534,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Ulów, stan. 7, gm. Tomaszów Lubelski woj. lubelskie",
           opis: "Srebrny naszyjnik z okresu rzymskiego (………w. po Chr., kultura wielbarska)",
           badania: "Badania wykopaliskowe w ……… r. (B. Niezabitowska-Wiśniewska).",
+		  rekonstrukcja: "BN-WNaszyjnikGlbZlaczonyAOTPose.glb",
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
