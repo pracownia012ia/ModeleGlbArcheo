@@ -283,6 +283,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Podlodów, stan. 2,gm. Łaszczów, woj. Lubelskie",
           opis: "Naczynko okrągłodenne z epoki brązu (ok. 1400-1200 BC, kultura trzciniecka)",
           badania: "Badania wykopaliskowe w 2002 r. (J. Baginska, J. Niedźwiedź, H.Taras)",
+		  profil: "40. MuzTomaszow_Okaraglodenne_profil.png",
           miejsce: "Zbiory Muzeum Regionalnego im. dr. Janusza Petera w Tomaszowie Lubelskim",
           literatura: "Bagińska, Niedźwiedź, Taras 2001, ryc. 4: 4"
         },
