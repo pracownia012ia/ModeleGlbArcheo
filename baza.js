@@ -633,5 +633,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
+		{
+		  tytul: "Enkolpion",
+          plik: "TDEnkolpion6583GLbAO.glb",
+          poster: "75. TDEnkolpion6583Prev.png",
+          stanowisko: "Czermno, stan.1, gm. Tyszowce, woj. lubelskie",
+          opis: "Enkolpion z brązu (awers) z wczesnego średniowiecza (XI-XIII w.)",
+          badania: "Badania wykopaliskowe w … r. (J. Gurba)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: ""
+        },
 	  ]
     };
