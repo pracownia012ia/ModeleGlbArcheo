@@ -375,7 +375,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
       "rzym": [
 		{
           tytul: "Miecz Jednosieczny",
-          plik: "PLMiecz1201956GlbAO.glb",
+          plik: "PLMiecz1201956GlbAOVer2.glb",
           poster: "50_zdjecie_Miecz1.png",
           stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
           opis: "Miecz jednosieczny z młodszego okresu przedrzymskiego (koniec I w. przed Chr., kultura ……)",
