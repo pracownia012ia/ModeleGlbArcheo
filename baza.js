@@ -603,7 +603,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
       ],
 	  "sredniowiecze": [
 		{
-		  tytul: "Naczynie Wczesnosłowiańskie",
+		  tytul: "Naczynie",
           plik: "021Naczynie3ObjAOVer2.glb",
           poster: "72. 021Naczynie3Prev3.png",
           stanowisko: "Puławy-Włostowice, stan. 3, gm. Puławy, woj. lubelskie",
@@ -644,7 +644,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           literatura: ""
         },
 		{
-		  tytul: "Ikonka z Czermna",
+		  tytul: "Ikonka",
           plik: "IkonkaZCzermnGlbAO.glb",
           poster: "76. MZIkonkaZCzermnaPrev.png",
           stanowisko: "Czermno, stan.1, gm. Tyszowce, woj. lubelskie",
