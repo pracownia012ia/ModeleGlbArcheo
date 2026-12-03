@@ -340,7 +340,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
         },
         {
 		  tytul: "Naczynie pomorskie",
-          plik: "NaczyniePomorskieBlend2AOVer2.glb",
+          plik: "NaczyniePomorskieBlend2AOSmallerVer2.glb",
           poster: "MuzeumNaczyniePomorskiePrev.png",
           stanowisko: "Żuków, stan. 1,gm.…woj. lubelskie",
           opis: "Naczynie rytualne, tzw. kernos z wczesnej epoki żelaza (600-500 BC, kultura pomorska)",
@@ -479,7 +479,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
         },
 		{
           tytul: "Srebrna klamerka esowata",
-          plik: "MZKlamEsoAgGlbAO.glb",
+          plik: "MZKlamEsoAgGlbAOVer2.glb",
           poster: "60. MZKlamEsoAgGlb2-screenshot.png",
           stanowisko: "Masłomęcz, stan.…,gm. Hrubieszów, woj. lubelskie",
           opis: "Srebrna klamerka esowata z okresu rzymskiego (koniec II w. po Chr., kultura wielbarska)",
