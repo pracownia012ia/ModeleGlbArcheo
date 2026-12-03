@@ -575,6 +575,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Ulów, stan. 7, gm. Tomaszów Lubelski woj. lubelskie",
           opis: "Naczynie gliniane z okresu rzymskiego (………w. po Chr., kultura wielbarska ???)",
           badania: "Badania wykopaliskowe w ……… r. (B. Niezabitowska-Wiśniewska).",
+		  profil: "69. BNWNaczynie1Final_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
