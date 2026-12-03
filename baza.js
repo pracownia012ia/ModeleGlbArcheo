@@ -663,5 +663,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
+		{
+		  tytul: "Plomba",
+          plik: "TDPlomba3AglbAO.glb",
+          poster: "78. TDplomba3aPrev",
+          stanowisko: "Czermno, stan.2, gm. Tyszowce, woj. lubelskie",
+          opis: "Plomba z ołowiu z wczesnego średniowiecza (XII-XIII w.)",
+          badania: "Badania wykopaliskowe w 2022-2023 r. (T. Dzieńkowski)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: "Dzieńkowski et al. 2025, w druku"
+        },
 	  ]
     };
