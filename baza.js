@@ -600,5 +600,18 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
-      ]
+      ],
+	  "sredniowiecze": [
+		{
+		  tytul: "Naczynie Wczesnosłowiańskie",
+          plik: "021Naczynie3ObjAO.glb",
+          poster: "72. 021Naczynie3Prev3.png",
+          stanowisko: "Puławy-Włostowice, stan. 3, gm. Puławy, woj. lubelskie",
+          opis: "Naczynie z wczesnego średniowiecza (VII w.)",
+          badania: "Badania wykopaliskowe w ……… r. (???????)",
+		  profil: "72. 021Naczynie3Final_profiles.png",
+          miejsce: "Zbiory Muzeum Narodowego w Lublinie",
+          literatura: "Lis 2016"
+        },
+	  ]
     };
