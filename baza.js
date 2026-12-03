@@ -578,5 +578,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
+		{
+          tytul: "Okucie Dziobowate",
+          plik: "BN-WOkucieDziobglbAO.glb",
+          poster: "70_zdjecie_okucieDziob.png",
+          stanowisko: "Ulów, stan. 7, gm. Tomaszów Lubelski woj. lubelskie",
+          opis: "Brązowe, dziobowate okucie pasa z okresu rzymskiego (………w. po Chr., kultura wielbarska ???)",
+          badania: "Badania wykopaliskowe w ……… r. (B. Niezabitowska-Wiśniewska).",
+          miejsce: "Zbiory IA UMCS",
+          literatura: ""
+        },
       ]
     };
