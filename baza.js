@@ -509,7 +509,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
         },
 		{ 
           tytul: "Pucharek Szklany",
-          plik: "MZSzklanyPuchDuzyGlb2AO.glb",
+          plik: "MZSzklanyPuchDuzyGlb2AOVer2.glb",
           poster: "62. MZSzklanyPuchDuzyGlb2-screenshot.png",
           stanowisko: "Masłomęcz, stan.…,gm. Hrubieszów, woj. lubelskie",
           opis: "Pucharek szklany z okresu rzymskiego (koniec III w. po Chr., kultura wielbarska)",
@@ -621,7 +621,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           opis: "Enkolpion z brązu (awers) z wczesnego średniowiecza (XI-XIII w.)",
           badania: "Badania wykopaliskowe w … r. (J. Gurba)",
           miejsce: "Zbiory IA UMCS",
-          literatura: ""
+          literatura: "Lis 2016"
         },
 	  ]
     };
