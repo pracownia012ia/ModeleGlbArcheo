@@ -396,7 +396,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
         },
 		{
 		  tytul: "Fibula Srebrna A.168",
-          plik: "PLFibulaAgGlb201728GlbAO.glb",
+          plik: "PLFibulaAgGlb201728GlbAOVer2.glb",
           poster: "52. FibulaAg2017-28Prev.png",
           stanowisko: "Malbork-Wielbark, gm. Malbork, woj. pomorskie",
           opis: "Srebrna fibula typu A.168 z okresu rzymskiego (2 poł. III – pocz. IV w. po Chr., kultura ……)",
