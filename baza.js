@@ -519,7 +519,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
         },
 		{
           tytul: "Orzeł Srebrny",
-          plik: "OrzelSwaryczowGlb2AO.glb",
+          plik: "OrzelSwaryczowGlb2AOVer2.glb",
           poster: "63. OrzeLSwaryczowPrev.png",
           stanowisko: "Swaryczów, stan.…, gm.…, woj. lubelskie",
           opis: "Orzeł posrebrzany (co to dokładnie?) z okresu rzymskiego (I………w. po Chr., kultura wielbarska)",
