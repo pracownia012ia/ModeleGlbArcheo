@@ -643,5 +643,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
+		{
+		  tytul: "Ikonka z Czermna",
+          plik: "IkonkaZCzermnGlbAO.glb",
+          poster: "76. MZIkonkaZCzermnaPrev.png",
+          stanowisko: "Czermno, stan.1, gm. Tyszowce, woj. lubelskie",
+          opis: "Kamienna ikonka z wczesnego średniowiecza (………… w.)",
+          badania: "Badania wykopaliskowe w … r. (J. Gurba)",
+          miejsce: "Zbiory Muzeum Zamojskiego w Zamościu",
+          literatura: ""
+        },
 	  ]
     };
