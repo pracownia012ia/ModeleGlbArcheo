@@ -55,7 +55,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
 		},
 		{
 		  tytul: "Zdobiona Czarka",
-          plik: "MuzeumNaczynieKCWRGlbAO.glb",
+          plik: "MuzeumNaczynieKCWRGlbAOVer2.glb",
           poster: "7_zdjecie_Naczynie.png",
           stanowisko: "Świerszczów-Kolonia, stan. 28, gm. Hrubieszów, woj. lubelskie",
           opis: "Czarka zdobiona w stylu wschodniolinearnym z wczesnego neolitu (VI/V tys. BC; kultura bukowogórska/ gr. Szarvas Érpart) ",
