@@ -610,8 +610,18 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           opis: "Naczynie z wczesnego średniowiecza (VII w.)",
           badania: "Badania wykopaliskowe w ……… r. (???????)",
 		  profil: "72. 021Naczynie3Final_profiles.png",
-          miejsce: "Zbiory Muzeum Narodowego w Lublinie",
+          miejsce: "Zbiory IA UMCS",
           literatura: "Lis 2016"
+        },
+		{
+		  tytul: "Enkolpion",
+          plik: "TDEnkolpion6580AO.glb",
+          poster: "73. Enkol6580Prev.png",
+          stanowisko: "Czermno, stan.1, gm. Tyszowce, woj. lubelskie",
+          opis: "Enkolpion z brązu (awers) z wczesnego średniowiecza (XI-XIII w.)",
+          badania: "Badania wykopaliskowe w … r. (J. Gurba)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: ""
         },
 	  ]
     };
