@@ -705,5 +705,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: "Florek, Stempin 2015"
         },
+		{
+		  tytul: "Zapinka Podkowiasta",
+          plik: "MFZapinkPodkGlbAO.glb",
+          poster: "82_zdjecie_Zapinka.png",
+          stanowisko: "Koprzywnica, stan. 123, gm. Sandomierz, woj. Świętokrzyskie",
+          opis: "zapinka podkowiasta z wczesnego średniowiecza (XI w.)",
+          badania: "Badania wykopaliskowe w 2018 r. (M. Florek)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: "Florek 2018; Florek, Krzywicka 2025"
+        },
 	  ]
     };
