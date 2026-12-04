@@ -690,7 +690,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Sandomierz, stan. 7, gm. Sandomierz, woj. Świętokrzyskie",
           opis: "Naczynie z wczesnego średniowiecza (XII w.)",
           badania: "Badania wykopaliskowe w 2015 r. (M. Florek)",
-		  profil: "72. 021Naczynie3Final_profiles.png",
+		  profil: "80. MFNaczynie1_Profil.png",
           miejsce: "Zbiory IA UMCS",
           literatura: "Florek, Stempin 2015"
         },
