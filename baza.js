@@ -715,5 +715,15 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: "Florek 2018; Florek, Krzywicka 2025"
         },
+		{
+		  tytul: "Plomba Gdańska",
+          plik: "MMPlombaGlbAO.glb",
+          poster: "83. _plomba_Gdanska.png",
+          stanowisko: "Lublin, stan. 4 (Czwartek),woj. lubelskie",
+          opis: "Ołowiana plomba gdańska z okresu nowożytnego (ok. XVI-XVII w.?)",
+          badania: "Badania wykopaliskowe w 1963 r. (S. Hoczyk-Siwek)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: ""
+        },
 	  ]
     };
