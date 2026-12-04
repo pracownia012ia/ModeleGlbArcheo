@@ -683,5 +683,16 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           miejsce: "Zbiory IA UMCS",
           literatura: "Dzieńkowski et al. 2025, w druku"
         },
+		{
+		  tytul: "Naczynie",
+          plik: "MFlorekGarnek1glbAO.glb",
+          poster: "80. Naczynie1tekstura.png",
+          stanowisko: "Sandomierz, stan. 7, gm. Sandomierz, woj. Świętokrzyskie",
+          opis: "Naczynie z wczesnego średniowiecza (XII w.)",
+          badania: "Badania wykopaliskowe w 2015 r. (M. Florek)",
+		  profil: "80. MFNaczynie1_Profil",
+          miejsce: "Zbiory IA UMCS",
+          literatura: "Florek, Stempin 2015"
+        },
 	  ]
     };
