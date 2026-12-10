@@ -60,6 +60,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Świerszczów-Kolonia, stan. 28, gm. Hrubieszów, woj. lubelskie",
           opis: "Czarka zdobiona w stylu wschodniolinearnym z wczesnego neolitu (VI/V tys. BC; kultura bukowogórska/ gr. Szarvas Érpart) ",
           badania: "Badania wykopaliskowe w 1988 r. (A. Kokowski, A. Zakościelna, H. Taras)",
+		  profil: "MuzeumNaczynieKCWRFinalObj_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: "Zakościelna A. 1988. Wielokulturowe stanowisko 28 w Świerszczowie Kolonii gm. Hrubieszów. W: J. Gurba (red.), Sprawozdania z badań terenowych Katedry Archeologii UMCS w 1988 roku. Lublin: Uniwersytet Marii Curie-Skłodowskiej, Katedra Archeologii, 6-11"
 		},
