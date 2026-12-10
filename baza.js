@@ -218,6 +218,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Ulów, stan. 3?gm. Tomaszów Lubelski, woj. lubelskie",
           opis: "Naczynie gliniane z eneolitu (III tys. BC, kultura ceramiki sznurowej)",
           badania: "Badania wykopaliskowe w ……… r. (B. Niezabitowska-Wiśniewska).",
+		  profil: "BNWMaleNaczynko2Final_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: ""
 		}
