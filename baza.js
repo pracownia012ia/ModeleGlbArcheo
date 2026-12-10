@@ -159,11 +159,12 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
 		},
 		{
 		  tytul: "Flasze z Kryzą",
-          plik: "MSzFlaszaKryza1-2GlbAOVer2.glb",
+          plik: "MSzFlaszaKryza1GlbAO.glb",
           poster: "19_zdjecie1_Flasza.png",
           stanowisko: "Karmanowice, stan.35, gm. Wąwolnica,woj. lubelskie",
           opis: "Flasza z kryzą imitująca główkę makówki z eneolitu (poł. IV – pocz. III tys. BC, kultura pucharów lejkowatych)",
           badania: "Badania wykopaliskowe w 1989 r. (J. Nogaj-Chachaj).",
+		  profil: "MSzFlaszkaZkryza1FinalObj_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: "J. Nogaj-Chachaj 1989, 1991"
 		},
