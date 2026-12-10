@@ -71,6 +71,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Las Stocki, stan. 7A, gm. Końskowola, woj. lubelskie",
           opis: "Czarka z ornamentem kłutym z wczesnego neolitu (1 poł. V tys. BC, kultura malicka)",
           badania: "Badania wykopaliskowe w 1984 r. (A. Zakościelna)",
+		  profil: "AZNaczynkoMalickieFinal_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: "Zakościelna A., Gurba J. 1997. Z problematyki kultury malickiej na Wyżynie Lubelsko-Wołyńskiej. Archeologia Polski Środkowowschodniej 2, 201-209."
 		},
