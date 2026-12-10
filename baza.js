@@ -186,6 +186,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Tominy, stan. 6,gm. Ożarów, woj. świętokrzyskie",
           opis: "Kubek z uchem ansa lunata z eneolitu (poł. IV – pocz. III tys. BC, kultura pucharów lejkowatych)",
           badania: "Badania wykopaliskowe w 2009 r. (M. Szeliga).",
+		  profil: "MSzKubekAnsuArtec_profiles.png", 
           miejsce: "Zbiory IA UMCS",
           literatura: ""
 		},
