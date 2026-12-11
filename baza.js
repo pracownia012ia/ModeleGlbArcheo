@@ -97,9 +97,19 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           literatura: "Kadrow S., Zakościelna A. 2000. An Outline of the Evolution of Danubian Cultures in Małopolska and Western. In: A. Kośko (ed.), The western border area of the Tripolye culture (= Baltic-Pontic Studies 3). Poznań: Adam Mickiewicz University, Institute of Eastern Studies, Institute of Prehistory, 187-255."
 		},
 		{
-		  tytul: "Przęsliki Tkackie",
+		  tytul: "Przęslik Tkacki",
           plik: "AZPrzesliki2FinalAoGlb.glb",
           poster: "8_zdjecie_Ciezarek.png",
+          stanowisko: "Las Stocki, stan. 7, gm. Końskowola, woj. lubelskie",
+          opis: "Zdobiony przęślik gliniany – zatyczka do wrzeciona (koniec V – poł. IV tys. BC, kultura lubelsko-wołyńska). ",
+          badania: "Badania wykopaliskowe w 1984 r. (A. Zakościelna)",
+          miejsce: "Zbiory IA UMCS",
+          literatura: "Zakościelna A. 1986. Z badań osady kultury wołyńsko-lubelskiej ceramiki malowanej w Lesie Stockim, stan. 7, gm. Końskowola. Sprawozdania Archeologiczne 38, 31-48."
+		},
+		{
+		  tytul: "Przęslik Tkacki",
+          plik: "AZCiezarekTkackiAO.glb",
+          poster: "8_zdjecie2_Przeslik.png",
           stanowisko: "Las Stocki, stan. 7, gm. Końskowola, woj. lubelskie",
           opis: "Zdobiony przęślik gliniany – zatyczka do wrzeciona (koniec V – poł. IV tys. BC, kultura lubelsko-wołyńska). ",
           badania: "Badania wykopaliskowe w 1984 r. (A. Zakościelna)",
