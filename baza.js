@@ -168,7 +168,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           literatura: "J. Nogaj-Chachaj 1989, 1991"
 		},
 		{
-		  tytul: "Flasze z Kryzą",
+		  tytul: "Flasza z Kryzą",
           plik: "MSzFlaszaKryza1GlbAO.glb",
           poster: "19_zdjecie1_Flasza.png",
           stanowisko: "Karmanowice, stan.35, gm. Wąwolnica,woj. lubelskie",
@@ -179,7 +179,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           literatura: "J. Nogaj-Chachaj 1989, 1991"
 		},
 		{
-		  tytul: "Flasze z Kryzą",
+		  tytul: "Flasza z Kryzą",
           plik: "MSzFlaszaZKryza2GlbAO.glb",
           poster: "19_zdjecie2_Flasza.png",
           stanowisko: "Karmanowice, stan.35, gm. Wąwolnica,woj. lubelskie",
@@ -334,6 +334,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Wieprzec,stan.1 , gm. Zamość, woj. Lubelskie",
           opis: "Kubek …… z epoki brązu/wczesnej epoki żelaza (…BC, kultura łużycka)",
           badania: "",
+		  profil: "EKKubeczekFinalObj_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
