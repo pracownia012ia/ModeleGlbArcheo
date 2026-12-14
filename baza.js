@@ -365,6 +365,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           stanowisko: "Jakubowice Murowane, stan. 5, woj. lubelskie",
           opis: "Kubek z ornamentem wypełnionym białą inkrustacją z wczesnej epoki żelaza (…BC, kultura łużycka)",
           badania: "Badania wykopaliskowe w … r. (U. Kurzątkowska, TYLKO?)",
+		  profil: "EKInkrustowanyKubekFinal_profiles.png",
           miejsce: "Zbiory IA UMCS",
           literatura: ""
         },
