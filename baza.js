@@ -377,8 +377,7 @@ const BAZA_URL = "https://pub-455c0d32f5c8404082c43a9158408b16.r2.dev";
           opis: "Naczynie rytualne, tzw. kernos z wczesnej epoki żelaza (600-500 BC, kultura pomorska)",
           badania: "Badania wykopaliskowe w 1960 r. (J. Gurba)",
           miejsce: "Zbiory Muzeum Narodowego w Lublinie",
-		  profil: "NaczyniePomorskieObjFinal_profiles.png",
-		  profil: "NaczyniePomorskieObjFinal_profiles.png",
+		  profil: "NaczyniePomorskieObjFinal_profiles2.png",
           literatura: "Czopek 1992, tabl. XLI; Kuśnierz 2010, ryc. 2: 1"
         }
 	  ],
